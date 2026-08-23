@@ -1,8 +1,18 @@
 # Not Truly Multilingual: Script Consistency as a Missing Dimension in VLM Evaluation
-> **A parallel-script benchmark isolating orthography to evaluate true multilingual capability in Vision-Language Models.**
-This repository contains the dataset, code, and evaluation results for the paper: **"Not Truly Multilingual: Script Consistency as a Missing Dimension in VLM Evaluation"** (PuMVR).
 
-*This repository is fully anonymized for double-blind peer review.*
+🎉 **Accepted to EMNLP 2026 Findings** 🎉
+
+> **A parallel-script benchmark isolating orthography to evaluate true multilingual capability in Vision-Language Models.**
+
+**Authors:** Prabhjot Singh*†, Bhushan Pawar*, Madhu Reddiboina*, Rajvee Sheth‡
+
+\* *RediMinds Inc., USA*
+† *The University of Texas at Austin, USA*
+‡ *Indian AI Research Organization (IAIRO), India*
+
+**Contact:** [prabhjot.singh@utexas.edu](mailto:prabhjot.singh@utexas.edu)
+
+This repository contains the dataset, code, and evaluation results for the paper: **"Not Truly Multilingual: Script Consistency as a Missing Dimension in VLM Evaluation"** (PuMVR).
 
 ## 📖 Overview
 
@@ -82,9 +92,6 @@ We evaluated 10 VLMs (e.g., GPT-4o, Gemini 2.5 Flash, Llama-3.2-11B-Vision, Qwen
 - **Cultural Entanglement:** Some instances may carry subtle script-specific cultural associations (e.g., Gurmukhi/Sikh, Shahmukhi/Islamic contexts), which reflects the lived reality of these scripts but may introduce confounds beyond pure orthographic variation.
 
 ## 🛠️ Usage
-
-### Prerequisites
-*Details regarding dependencies and environment setup will be populated upon de-anonymization and final release.*
 
 ### Running Evaluations
 Navigate to the respective model's directory within `codes/` and execute the provided Python scripts. For example, for GPT-4o:

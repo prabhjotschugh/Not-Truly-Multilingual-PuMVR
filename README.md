@@ -6,8 +6,8 @@
 
 **Authors:** Prabhjot Singh*†, Bhushan Pawar*, Madhu Reddiboina*, Rajvee Sheth‡
 
-\* *RediMinds Inc., USA*
-† *The University of Texas at Austin, USA*
+\* *RediMinds Inc., USA*<br>
+† *The University of Texas at Austin, USA*<br>
 ‡ *Indian AI Research Organization (IAIRO), India*
 
 **Contact:** [prabhjot.singh@utexas.edu](mailto:prabhjot.singh@utexas.edu)
